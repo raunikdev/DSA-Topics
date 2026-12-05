@@ -4,6 +4,8 @@ StartingLinkedList
         ↓
 Converting Array to LL
         ↓
-Traversal of LL
+Traversal of LL O(n)
         ↓
-Length of LL
+Length of LL O(n)
+        ↓
+Finding Node O(n)
