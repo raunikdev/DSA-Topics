@@ -16,6 +16,6 @@ public class StartingLinkedList {
     public static void main(String[] args) {
         Node y = new Node(3);
         Node x = new Node(1,y);
-        System.out.println(x.next);
+        System.out.println(x.next.data); //printed y
     }
 }
